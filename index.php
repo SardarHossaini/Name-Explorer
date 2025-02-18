@@ -14,7 +14,7 @@ $test=$test->fetchAll();
 ?>
 
 <?php require __DIR__."/view/header.php"; ?>
-<ul>
+<ul class="names">
   <?php foreach($test as $row): ?>
     <li>
       <a href="name.php?<?php http_build_query(['name'=>$row['Name']]) ?>"><?= e($row['Name']) ?></a>

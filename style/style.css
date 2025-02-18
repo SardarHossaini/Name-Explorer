@@ -41,3 +41,9 @@ header nav a:hover {
   color: rgba(34, 106, 251, 0.754);
   border: 2px solid rgba(34, 106, 251, 0.754);
 }
+.names {
+  padding-left: 50px;
+}
+li {
+  list-style-type: disc;
+}
