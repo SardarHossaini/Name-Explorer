@@ -44,9 +44,14 @@ header nav a:hover {
 .names {
   margin-left: 30px;
   padding-left: 50px;
+  padding-top: 20px;
+  /* display: grid;
+  grid-template-columns: repeat(4, auto);
+  grid-row: auto; */
 }
 li {
   list-style-type: disc;
+  margin: 5px 0;
 }
 li a {
   text-transform: capitalize !important;

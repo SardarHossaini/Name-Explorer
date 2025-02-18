@@ -13,9 +13,9 @@ $test=get_names($letter);
 <?php require __DIR__."/view/header.php"; ?>
 <ul class="names">
   <?php foreach($test as $row): ?>
+    <?php $word=strtolower($row['Name']) ?>
     <li>
-      <a href="name.php?<?php http_build_query(['name'=>$row['Name']]) ?>"><?= e(strtolower($row['Name'])) ?></a>
-      
+       <a href="name.php?<?php echo http_build_query(['name'=>$word])?>"><?= e($word)?></a>
     </li>
   <?php endforeach; ?>
 </ul>
