@@ -15,4 +15,13 @@ function gen_alphabet(){
   }
   return $output;
 }
+
+function get_names($letter){
+  global $pdo;
+  $test=$pdo->prepare("SELECT DISTINCT `Name` FROM `popular_baby_names` WHERE `Name` LIKE :expr ORDER BY `Name` ASC; ");
+  $test->bindValue(":expr", $letter."%");
+  $test->execute();
+  $test=$test->fetchAll();
+  return $test;
+}
 ?>

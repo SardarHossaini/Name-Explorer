@@ -42,8 +42,12 @@ header nav a:hover {
   border: 2px solid rgba(34, 106, 251, 0.754);
 }
 .names {
+  margin-left: 30px;
   padding-left: 50px;
 }
 li {
   list-style-type: disc;
+}
+li a {
+  text-transform: capitalize !important;
 }
