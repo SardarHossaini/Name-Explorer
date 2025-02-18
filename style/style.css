@@ -1,0 +1,43 @@
+* {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  padding: 0;
+  margin: 0;
+}
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-bottom: 2px solid #ccc;
+  background-color: #eee;
+  padding: 20px 20px 40px 20px;
+}
+header h1 {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  margin-top: 24px;
+  margin-bottom: 15px;
+}
+header p {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+header nav {
+  text-align: center;
+  margin-top: 10px;
+  padding: 0 40px;
+  line-height: 65px;
+}
+header nav a {
+  text-decoration: none;
+  color: #777;
+  padding: 10px 18px;
+  margin: 6px;
+  border: 2px solid #777;
+  border-radius: 5px;
+  font-size: 22px;
+}
+header nav a:hover {
+  color: rgba(34, 106, 251, 0.754);
+  border: 2px solid rgba(34, 106, 251, 0.754);
+}
