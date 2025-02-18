@@ -15,7 +15,7 @@ $alphabet= gen_alphabet();
     <p>Explore and find names</p>
     <nav>
       <?php foreach($alphabet as $letter): ?>
-        <a href="index.php?letter=<?=e($letter)?>"><?=e($letter)?></a>
+        <a href="char.php?letter=<?=e($letter)?>"><?=e($letter)?></a>
       <?php endforeach; ?>
     </nav>
   </header>
