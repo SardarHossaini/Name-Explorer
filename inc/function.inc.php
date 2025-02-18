@@ -16,12 +16,21 @@ function gen_alphabet(){
   return $output;
 }
 
-function get_names($letter){
+function get_names($letter):array{
   global $pdo;
   $test=$pdo->prepare("SELECT DISTINCT `Name` FROM `popular_baby_names` WHERE `Name` LIKE :expr ORDER BY `Name` ASC; ");
   $test->bindValue(":expr", $letter."%");
   $test->execute();
   $test=$test->fetchAll();
   return $test;
+}
+
+function get_name_entries(string $name):array{
+  global $pdo;
+  $stsm=$pdo->prepare('SELECT *  FROM `popular_baby_names` WHERE `Name` = :name ORDER BY `Years` ASC;');
+  $stsm->bindValue(":name",$name);
+  $stsm->execute();
+  return $stsm->fetchAll(PDO::FETCH_ASSOC);
+
 }
 ?>

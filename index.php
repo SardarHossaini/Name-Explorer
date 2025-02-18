@@ -19,3 +19,5 @@ $test=get_names($letter);
     </li>
   <?php endforeach; ?>
 </ul>
+
+<?php require __DIR__."/view/footer.php"; ?>
