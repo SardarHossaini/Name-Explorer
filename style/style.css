@@ -3,6 +3,10 @@
   padding: 0;
   margin: 0;
 }
+.title a {
+  text-decoration: none;
+  color: #333;
+}
 header {
   display: flex;
   flex-direction: column;
@@ -48,7 +52,7 @@ header nav a:hover {
   min-height: 38vh;
 }
 li {
-  list-style-type: disc;
+  /* list-style-type: disc; */
   margin: 5px 0;
 }
 li a {

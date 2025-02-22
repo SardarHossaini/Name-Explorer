@@ -11,7 +11,7 @@ $alphabet= gen_alphabet();
 </head>
 <body>
   <header>
-    <h1>Name Explorer</h1>
+    <h1 class="title"><a href="index.php">Name Explorer</a></h1>
     <p>Explore and find names</p>
     <nav>
       <?php foreach($alphabet as $letter): ?>

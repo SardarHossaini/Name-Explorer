@@ -33,4 +33,11 @@ function get_name_entries(string $name):array{
   return $stsm->fetchAll(PDO::FETCH_ASSOC);
 
 }
+
+function gen_names_overview():array{
+  global $pdo;
+  $stsm=$pdo->prepare('SELECT Name, SUM(`Count`) AS `sum`FROM `popular_baby_names` GROUP BY `Name`ORDER BY `sum` DESC LIMIT 10;');
+  $stsm->execute();
+  return $stsm->fetchAll(PDO::FETCH_ASSOC);
+}
 ?>
