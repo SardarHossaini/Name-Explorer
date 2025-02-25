@@ -40,4 +40,5 @@ function gen_names_overview():array{
   $stsm->execute();
   return $stsm->fetchAll(PDO::FETCH_ASSOC);
 }
+
 ?>
