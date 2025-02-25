@@ -40,5 +40,15 @@ function gen_names_overview():array{
   $stsm->execute();
   return $stsm->fetchAll(PDO::FETCH_ASSOC);
 }
+function render($view,$test){
+  extract($test);
+  ob_start();
+  require __DIR__."/../view/pages/".$view.".php";
+  $contents=ob_get_clean();
+  
+  $alphabet= gen_alphabet();
+  require __DIR__."/../view/layout/main.view.php";
 
+  
+}
 ?>
