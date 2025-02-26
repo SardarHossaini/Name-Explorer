@@ -11,6 +11,7 @@ $name_list=get_name_entries($name);
 
 render("name.view",[
   "name"=>$name,
+  "letter"=>$name[0],
   "name_list"=>$name_list,
 ])
 
