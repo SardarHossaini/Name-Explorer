@@ -12,8 +12,12 @@
     <h1 class="title"><a href="index.php">Name Explorer</a></h1>
     <p>Explore and find names</p>
     <nav>
-      <?php foreach($alphabet as $letter): ?>
-        <a href="char.php?letter=<?=e($letter)?>" class="active"><?=e($letter)?></a>
+      <?php foreach($alphabet as $char): ?>
+        <a href="char.php?letter=<?=e($char)?>"
+        <?php if(!empty($letter) && $letter==$char):?> 
+        class="active"
+        <?php endif; ?>
+        ><?=e($char)?></a>
       <?php endforeach; ?>
     </nav>
   </header>
