@@ -16,13 +16,23 @@ function gen_alphabet(){
   return $output;
 }
 
-function get_names($letter):array{
+function get_names($letter,int $page=1,int $prePage=15):array{
   global $pdo;
-  $test=$pdo->prepare("SELECT DISTINCT `Name` FROM `popular_baby_names` WHERE `Name` LIKE :expr ORDER BY `Name` ASC; ");
+  $page=max(1,$page);
+  $test=$pdo->prepare("SELECT DISTINCT `Name` FROM `popular_baby_names` WHERE `Name` LIKE :expr ORDER BY `Name` ASC LIMIT :limit OFFSET :offset ");
   $test->bindValue(":expr", $letter."%");
+  $test->bindValue(":limit",$prePage,PDO::PARAM_INT);
+  $test->bindValue(":offset",($page-1)*$prePage,PDO::PARAM_INT);
   $test->execute();
   $test=$test->fetchAll();
   return $test;
+}
+function count_name_by_initial(string $char): int{
+  global $pdo;
+  $stsm=$pdo->prepare("SELECT Count(DISTINCT `Name`) AS `name-count` FROM `popular_baby_names` WHERE `Name` LIKE :expr;");
+  $stsm->bindValue(":expr","{$char}%");
+  $stsm->execute();
+  return $stsm->fetch(PDO::FETCH_ASSOC)['count'];
 }
 
 function get_name_entries(string $name):array{
