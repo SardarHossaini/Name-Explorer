@@ -6,3 +6,8 @@
     </li>
   <?php endforeach; ?>
 </ul>
+<?php 
+for($x=1;$x<=($pagination['count']/$pagination['prePage']+1);$x++): ?>
+  <a href="char.php?<?php echo http_build_query(['letter'=>$letter,'page'=>$x])?>"><?= $x ?></a>
+<?php endfor; ?>
+

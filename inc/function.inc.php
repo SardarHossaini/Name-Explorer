@@ -32,7 +32,7 @@ function count_name_by_initial(string $char): int{
   $stsm=$pdo->prepare("SELECT Count(DISTINCT `Name`) AS `name-count` FROM `popular_baby_names` WHERE `Name` LIKE :expr;");
   $stsm->bindValue(":expr","{$char}%");
   $stsm->execute();
-  return $stsm->fetch(PDO::FETCH_ASSOC)['count'];
+  return $stsm->fetch(PDO::FETCH_ASSOC)['name-count'];
 }
 
 function get_name_entries(string $name):array{
