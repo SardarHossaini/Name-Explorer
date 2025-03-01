@@ -7,8 +7,10 @@
     </li>
   <?php endforeach; ?>
 </ul>
-<?php 
+<div class="page">
+  <?php 
 for($x=1;$x<=($pagination['count']/$pagination['prePage']+1);$x++): ?>
-  <a href="char.php?<?php echo http_build_query(['letter'=>$letter,'page'=>$x])?>"><?= $x ?></a>
+  <a href="char.php?<?php echo http_build_query(['letter'=>$letter,'page'=>$x])?>" class="pages"><?= $x ?></a>
 <?php endfor; ?>
+</div>
 

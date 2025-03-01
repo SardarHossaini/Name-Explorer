@@ -91,3 +91,15 @@ h1.char-title {
   margin-top: 20px;
   margin-left: 30px;
 }
+.page {
+  display: grid;
+  grid-template-columns: repeat(20px, 10frq);
+  justify-content: center;
+}
+.page .pages {
+  text-align: center;
+  padding: 5px;
+  margin: 5px;
+  background-color: rgba(34, 106, 251, 0.754);
+  text-decoration: none;
+}
