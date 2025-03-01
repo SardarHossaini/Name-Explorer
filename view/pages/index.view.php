@@ -1,4 +1,4 @@
-<h1>Most common names:</h1>
+<h1 class="index-header">Most common names:</h1>
 <ol class="names">
 <?php foreach($test as $row): ?>
   <?php $word=strtolower($row['Name']) ?>

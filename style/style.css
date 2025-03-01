@@ -51,12 +51,22 @@ header nav a:hover {
   padding-top: 20px;
   min-height: 38vh;
 }
+ol {
+  margin-bottom: 20px;
+}
 li {
   /* list-style-type: disc; */
-  margin: 5px 0;
+  margin: 7px 0;
 }
 li a {
   text-transform: capitalize !important;
+  font-size: 18px;
+  text-decoration: none;
+  color: black;
+  margin-left: 5px;
+}
+li a:hover {
+  color: deepskyblue;
 }
 footer {
   height: 100px;
@@ -75,4 +85,7 @@ table td {
 }
 .names h1 {
   margin-bottom: 20px;
+}
+h1.index-header {
+  margin-left: 30px;
 }
