@@ -10,10 +10,10 @@
 </head>
 <body>
   <header>
-    <h1 class="title font-bold text-5xl text-red-700"><a href="index.php">Name Explorer</a></h1>
+    <h1 class="title"><a href="index.php">Name Explorer</a></h1>
     <p>Explore and find names</p>
     <nav>
-      <?php $letter=strtoupper($letter); ?>
+      <!-- <?php $letter=strtoupper($letter); ?> -->
       <?php foreach($alphabet as $char): ?>
         <a href="char.php?letter=<?=e($char)?>"
         <?php if(!empty($letter) && $letter==$char):?> 
