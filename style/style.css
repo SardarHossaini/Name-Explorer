@@ -5,7 +5,7 @@
 }
 .title a {
   text-decoration: none;
-  color: #333;
+  color: rgba(34, 106, 251, 0.754);
 }
 header {
   display: flex;
@@ -66,7 +66,7 @@ li a {
   margin-left: 5px;
 }
 li a:hover {
-  color: deepskyblue;
+  color: rgba(34, 106, 251, 0.754);
 }
 footer {
   height: 100px;
@@ -86,6 +86,8 @@ table td {
 .names h1 {
   margin-bottom: 20px;
 }
-h1.index-header {
+h1.index-header,
+h1.char-title {
+  margin-top: 20px;
   margin-left: 30px;
 }

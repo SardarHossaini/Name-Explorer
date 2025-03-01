@@ -1,3 +1,4 @@
+<h1 class="char-title">Names Start with: <?= $letter ?></h1>
 <ul class="names">
   <?php foreach($test as $row): ?>
     <?php $word=strtolower($row['Name']) ?>
