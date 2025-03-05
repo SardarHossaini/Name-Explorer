@@ -1,4 +1,4 @@
-<div class="names">
+<div class="name-view">
   <h1>Statistic for the name: <?= e($name)?></h1>
 <?php if(empty($name_list)):?>
   <p>We couldn't find this name!!!</p>

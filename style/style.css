@@ -26,6 +26,27 @@ header p {
   font-size: 18px;
   margin-bottom: 10px;
 }
+.index-view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+.index-view h1 {
+  margin-bottom: 10px;
+}
+.index-view ul li {
+  margin: 7px 0;
+  font-size: 18px;
+}
+.index-view ul li a {
+  color: black;
+  text-decoration: none;
+}
+.index-view ul li a:hover {
+  text-decoration: underline;
+  color: rgba(34, 106, 251, 0.754);
+}
 header nav {
   text-align: center;
   margin-top: 10px;
@@ -91,15 +112,59 @@ h1.char-title {
   margin-top: 20px;
   margin-left: 30px;
 }
-.page {
-  display: grid;
-  grid-template-columns: repeat(20px, 10frq);
-  justify-content: center;
-}
+
 .page .pages {
   text-align: center;
   padding: 5px;
   margin: 5px;
   background-color: rgba(34, 106, 251, 0.754);
   text-decoration: none;
+}
+.name-view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+.name-view table {
+  width: auto;
+  max-width: 100%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+.name-view table,
+.name-view th,
+.name-view td {
+  border: 1px solid #ddd;
+}
+.name-view th,
+.name-view td {
+  padding: 8px;
+  text-align: left;
+}
+.name-view tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+.name-view th {
+  background-color: #4caf50;
+  color: white;
+}
+
+.pagination {
+  margin-top: 20px;
+}
+
+.pagination a {
+  padding: 5px 8px;
+  background-color: rgba(34, 106, 251, 0.754);
+  text-decoration: none;
+  color: white;
+  margin: 0 2px;
+  border-radius: 3px;
+}
+.pagination a.active {
+  background-color: rgb(0, 85, 255);
+}
+.pagination span {
+  font-size: 18px;
 }
