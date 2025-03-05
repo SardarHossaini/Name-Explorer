@@ -66,12 +66,6 @@ header nav a:hover {
   color: rgba(34, 106, 251, 0.754);
   border: 2px solid rgba(34, 106, 251, 0.754);
 }
-.names {
-  margin-left: 30px;
-  padding-left: 50px;
-  padding-top: 20px;
-  min-height: 38vh;
-}
 ol {
   margin-bottom: 20px;
 }
@@ -152,6 +146,7 @@ h1.char-title {
 
 .pagination {
   margin-top: 20px;
+  margin-bottom: 20px;
 }
 
 .pagination a {
@@ -164,6 +159,7 @@ h1.char-title {
 }
 .pagination a.active {
   background-color: rgb(0, 85, 255);
+  color: white;
 }
 .pagination span {
   font-size: 18px;

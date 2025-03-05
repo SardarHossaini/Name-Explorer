@@ -9,7 +9,7 @@ if(strlen($letter) > 1){
 if(strlen($letter)===0){
   header("Location:index.php");
 }
-$prePage=15;
+$prePage=10;
 $page=(int)($_GET['page']?? 1 );
 $test=get_names($letter,$page,$prePage);
 $count=count_name_by_initial($letter);
